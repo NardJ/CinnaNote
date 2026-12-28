@@ -1,165 +1,174 @@
 # CinnaNote
 
-**Markdown-notities en afvinkbare taken op je Cinnamon-bureaublad.**
+**Markdown sticky notes and checklists for the Cinnamon desktop.**
 
-Klik op een vakje om een taak af te vinken. Klik op de tekst om de Markdown te bewerken. Elk briefje heeft zijn eigen opmaak en een lokaal `.md`-bestand dat je ook in een andere teksteditor kunt openen.
+Click a checkbox to complete a task. Click the text to edit the Markdown. Each note has its own appearance and lives in a local `.md` file that you can open in your favorite text editor.
 
-| Compacte takenlijst | Donker briefje met schuifbalk |
+| Compact checklist | Dark note with a scrollbar |
 | --- | --- |
-| ![Lichtgeel briefje met taken voor vandaag en morgen](voorbeelden/compact.png) | ![Donker briefje met een citaat, drie taken en een schuifbalk](voorbeelden/dark.png) |
+| ![A yellow note with tasks for today and tomorrow](examples/compact.png) | ![A dark project checklist with one completed task and a vertical scrollbar](examples/dark.png) |
 
-*Voorbeelden gerenderd met Pango en Cairo. Het uiterlijk hangt af van je lettertype en schermschaal.*
+*Examples rendered with Pango and Cairo. The appearance may vary with your fonts and display scaling.*
 
-[Installeren](#installeren) · [Eerste notitie](#eerste-notitie) · [Instellingen](#instellingen) · [Bijwerken](#bijwerken) · [Herstellen](#herstellen)
+[Install](#install) · [Write your first note](#write-your-first-note) · [Settings](#settings) · [Update](#update) · [Restore a note](#restore-a-note)
 
-## Installeren
+## Install
 
-CinnaNote 1.4 is gemaakt voor **Linux Mint met Cinnamon 6.x**. De editor gebruikt Python 3, PyGObject en GTK 3. Het installatiescript controleert of die onderdelen aanwezig zijn.
+CinnaNote 1.4 is designed for **Linux Mint with Cinnamon 6.x**. The installer checks for Python 3, PyGObject and GTK 3.
 
-1. Kies op GitHub **Code → Download ZIP** en pak het archief uit.
-2. Open de map met `install.sh` in een terminal.
-3. Voer het volgende commando uit als gewone gebruiker, zonder `sudo`.
+1. On GitHub, choose **Code → Download ZIP** and extract the archive.
+2. Open a terminal in the folder containing `install.sh`.
+3. Run the installer as your regular user, without `sudo`.
 
-```bash
-bash install.sh
-```
+   ```bash
+   bash install.sh
+   ```
 
-4. Open **Systeeminstellingen → Desklets → Beheren**, selecteer **CinnaNote** en klik op **+**. Herhaal deze stap voor elk extra briefje.
+4. Open **System Settings → Desklets → Manage**, select **CinnaNote** and click **+**. Repeat this step to add more notes.
 
-Zie je CinnaNote nog niet? Sluit het instellingenvenster en open het opnieuw. Meld je zo nodig een keer af en weer aan.
+If CinnaNote is missing from the list, reopen the Desklets window. If necessary, sign out and back in.
 
-## Eerste notitie
+## Write your first note
 
-Klik op **Klik om te schrijven…** en plak dit voorbeeld in de editor.
+Click **Click to write…** on the desktop and paste this example into the editor.
 
 ```markdown
-# Vandaag
-- [ ] **Bellen** over de afspraak
-- [x] Planten water geven
-- [ ] Boodschappen doen
+# Today
+- [ ] Pick up groceries
+- [ ] Finish the shopping list for Saturday’s birthday party
+- [x] Water the plants
 
-## Morgen
-- [ ] Foto’s uitzoeken
+## Tomorrow
+- [ ] Sort vacation photos
+- [ ] Make plans for the weekend
 
-> Neem de fietssleutel mee.
+> Remember to bring the bike key.
 ```
 
-Kies **Opslaan** om terug te gaan naar het bureaublad. Je kunt nu op een vakje klikken om de taakstatus direct in het bestand op te slaan. Sleep aan de binnenmarge om het briefje te verplaatsen.
+Choose **Save** to return to the desktop. Clicking a checkbox saves the change immediately. To move the note, drag it by the inside margin.
 
 <details>
-<summary>Markdown en sneltoetsen</summary>
+<summary>Markdown support and keyboard shortcuts</summary>
 
-CinnaNote ondersteunt zes kopniveaus, lijsten, taakvakjes, **vet**, *cursief*, ~~doorgehaald~~, citaten, scheidingslijnen, inlinecode en codeblokken. Elke nieuwe regel in het bestand begint ook op het briefje een nieuwe regel.
+CinnaNote supports six heading levels, lists, task checkboxes, **bold**, *italic*, ~~strikethrough~~, quotes, horizontal rules, inline code and fenced code blocks. Each line break in the file starts a new line on the desktop.
 
-| Sneltoets | In de editor |
+| Shortcut | Editor action |
 | --- | --- |
-| `Ctrl+B` / `Ctrl+I` | Vet of cursief |
-| `Ctrl+T` | Van de huidige regel een taak maken |
-| `Enter` / `Shift+Enter` | De lijst voortzetten of een gewone regel invoegen |
-| `Ctrl+Z` / `Ctrl+Shift+Z` | Ongedaan maken of opnieuw uitvoeren |
-| `Ctrl+S` | Opslaan en verder schrijven |
-| `Ctrl+Enter` | Opslaan en sluiten |
-| `Esc` | Sluiten met een vraag bij onopgeslagen wijzigingen |
+| `Ctrl+B` / `Ctrl+I` | Apply bold or italic formatting |
+| `Ctrl+T` | Turn the current line into a task |
+| `Enter` / `Shift+Enter` | Continue the list or insert a plain line break |
+| `Ctrl+Z` / `Ctrl+Shift+Z` | Undo or redo |
+| `Ctrl+S` | Save and keep editing |
+| `Ctrl+Enter` | Save and close |
+| `Esc` | Close the editor and prompt if there are unsaved changes |
 
-Links verschijnen als onderstreepte tekst. HTML, afbeeldingen, tabellen en complexe geneste Markdown hebben geen speciale weergave.
+Links appear as underlined text. HTML, images, tables and complex nested Markdown have no special rendering.
 
 </details>
 
-## Instellingen
+## Settings
 
-Klik met rechts op een briefje en kies **Configureren**. Elk briefje heeft eigen instellingen.
+Right-click a note and choose **Configure**. Each note has its own settings. The **Text** tab controls how the note looks on your desktop.
 
-| Tabblad | Wat kun je aanpassen? |
+| Tab | What you can change |
 | --- | --- |
-| **Notitie** | Breedte, automatische of vaste hoogte, regelafbreking, scrollgedrag, alleen-lezen en doorstrepen van voltooide taken |
-| **Papier** | Achtergrond, rand, hoekafronding en binnenmarges per zijde |
-| **Tekst** | Lettertype, grootte, tekstkleur, taakaccenten, regelafstand en tekstschaduw |
+| **Note** | Read-only mode, line wrapping, completed task styling, width, automatic or fixed height and scrolling |
+| **Paper** | Background color, transparency, corner radius, margins and border |
+| **Text** | Font, size, color, transparency, checkbox color, line spacing and text shadow |
 
-**Alleen tekst op je achtergrond?** Zet de papiertransparantie op 100% en de randdikte op 0 px. Papier, rand en tekst hebben elk hun eigen transparantie. Een kleine tekstschaduw kan de letters op een drukke achtergrond leesbaar houden.
+For text directly on your wallpaper, set **Paper transparency** to **100%** and **Border width** to **0 px**. Paper, border and text each have a separate transparency setting. A subtle text shadow can improve readability on a busy background.
 
-### Automatische hoogte
+Enable **Read-only** to prevent both text edits and checkbox changes.
 
-Zet **Notitie → Afmetingen → Automatische hoogte** aan om het briefje met de inhoud te laten meegroeien en krimpen. Versie 1.4 meet de getekende letters, afgebroken regels, taakvakjes en schaduw en voegt je boven- en ondermarge toe. Lege regels aan het begin en einde blijven in het bestand bewaard en tellen niet mee voor de hoogte.
+### Automatic height
 
-| Vaste hoogte | Automatische hoogte |
+Turn on **Note → Dimensions → Automatic height** to make the note grow and shrink with its contents. CinnaNote measures the rendered text, including wrapped lines, checkboxes and shadows, then adds your top and bottom margins. Leading and trailing blank lines stay in the file without adding height.
+
+| Fixed height | Automatic height |
 | --- | --- |
-| ![Een taak die bij vaste hoogte gedeeltelijk zichtbaar is](voorbeelden/fixed.png) | ![Dezelfde notitie met alle regels en taakvakjes in beeld](voorbeelden/auto.png) |
+| ![Only the first line of a long task fits in this fixed-height note](examples/fixed.png) | ![The same note expands to show the full task and a completed task below it](examples/auto.png) |
 
-Schakel automatische hoogte uit om je eerder gekozen vaste hoogte weer te gebruiken. Bij een notitie die hoger is dan het scherm blijft scrollen mogelijk.
+Turn off **Automatic height** to return to your previous fixed height. If the note would be taller than your screen, you can still scroll through it.
 
 <details>
-<summary>Zo maak je de compacte takenlijst uit het voorbeeld</summary>
+<summary>Recreate the compact checklist</summary>
 
-Kies **Sans 10 pt**, een breedte van **360 px** en automatische hoogte. Schakel **Papier → Binnenmarges → Marges per zijde instellen** in.
+Set the width to **360 px**, turn on **Automatic height** and choose **Sans 10 pt**. Leave **Font size** at **0** to use the size from the font picker. Under **Paper → Margins**, enable **Set each margin separately**.
 
-| Instelling | Waarde |
+| Setting | Value |
 | --- | ---: |
-| Links / rechts | 12 / 14 px |
-| Boven / onder | 8 / 10 px |
-| Tekst → Regelafstand → Tussen regels en taken | 1 px |
-| Binnen afgebroken regels | −1 px |
-| Extra ruimte per lege regel | 6 px |
+| Left / Right | 12 / 14 px |
+| Top / Bottom | 8 / 10 px |
+| Text → Line spacing → Between lines and tasks | 1 px |
+| Within wrapped lines | −1 px |
+| Extra space per blank line | 6 px |
 
-Met een negatieve regelafstand zet je de regels dichter op elkaar. Laat de lettergrootte op 0 staan als je de grootte uit de lettertypekiezer wilt gebruiken.
+Negative spacing brings lines closer together. Adjust **Within wrapped lines** to tighten a long task while keeping separate tasks easy to distinguish.
 
 </details>
 
 <details>
-<summary>Vijf manieren om te scrollen</summary>
+<summary>Choose a scroll mode</summary>
 
-| Scrollstand | Bediening |
+Under **Note → Scrolling**, choose how to navigate text that extends beyond the note.
+
+| Scroll mode | How it works |
 | --- | --- |
-| Schuifbalken bij aanwijzen | De benodigde balken verschijnen als je de muis boven het briefje houdt. |
-| Schuifbalken altijd bij overloop | De balken blijven zichtbaar zolang de tekst niet past. |
-| Automatisch bij de randen | Beweeg naar een rand om te scrollen. In het midden stopt de beweging. |
-| Muispositie volgen | Beweeg van boven naar beneden of van links naar rechts door de notitie. |
-| Alleen muiswiel of touchpad | Lees zonder zichtbare schuifbalken. |
+| Show scrollbars on hover | Scrollbars appear as needed when the pointer is over the note. |
+| Show scrollbars on overflow | Scrollbars stay visible while the content exceeds the available space. |
+| Scroll at the edges | Move the pointer toward an edge to scroll and back to the center to stop. |
+| Follow the pointer | Move the pointer up and down or across the note to select the visible area. |
+| Mouse wheel or touchpad only | Scroll without visible bars. |
 
-Het wiel en het touchpad werken in alle standen. Schakel regelafbreking uit en gebruik **Shift + muiswiel** om horizontaal te scrollen.
+The mouse wheel and touchpad work in every mode. To scroll horizontally, turn off **Wrap long lines** and hold **Shift** while scrolling.
 
 </details>
 
-## Bijwerken
+## Update
 
 > [!IMPORTANT]
-> Sla open wijzigingen op en **laat je bestaande briefjes op het bureaublad staan**. Als je een briefje verwijdert en opnieuw toevoegt, kan Cinnamon het een nieuw nummer geven. De opmaak is gekoppeld aan dat nummer.
+> Save your changes and **keep your existing notes on the desktop**. Cinnamon may assign a new instance ID when you remove and re-add a desklet. Your appearance settings are tied to that ID.
 
-1. Sluit de editor en het instellingenvenster.
-2. Pak de nieuwe versie uit en voer in de nieuwe map `bash install.sh` uit.
-3. Meld je één keer af en weer aan om de bijgewerkte code te laden.
+1. Close the editor and settings window.
+2. Extract the new release and run `bash install.sh` from its folder.
+3. Sign out and back in once to load the updated code.
 
-Het script maakt vóór de update een lokale back-up van de aanwezige notities, bestandskoppelingen, instellingen en programmabestanden. Het controleert de gekopieerde notities en toont het back-uppad in de terminal.
+Before updating, the installer backs up existing notes, file associations, settings and program files. It verifies the note copies and prints the backup location in the terminal.
 
-## Herstellen
+**Upgrading from the Dutch edition?** Use the same steps. CinnaNote keeps your original note filenames, text and settings. It can also open backups made by the Dutch edition.
 
-Is na een update een ander briefje zichtbaar? Klik met rechts op het briefje en kies **Notitie openen of herstellen…**. Zoek de eerste regel van je tekst en controleer de wijzigingsdatum.
+## Restore a note
 
-- Kies **Openen** om een bestaande notitie aan dit briefje te koppelen.
-- Kies **Herstel als kopie** om een back-up in een nieuw bewerkbaar bestand te openen. De huidige tekst en de back-up blijven bewaard.
+If a desklet shows the wrong note, right-click it and choose **Open or restore note…**. Identify the note by its first line and modification date.
 
-Deze acties herstellen de inhoud. Bij een nieuw Cinnamon-nummer worden de opmaakinstellingen van het vorige nummer niet automatisch overgenomen.
+- Choose **Open** to associate an existing note with this desklet.
+- Choose **Restore as copy** to open a backup in a new editable file. The current file and the backup both stay intact.
 
-### Lokale bestanden
+These actions recover the content. If Cinnamon assigned a new instance ID, the old appearance settings do not automatically transfer to it.
 
-Met **Rechtermuisknop → Map met notities openen** ga je direct naar je gegevens. De standaardlocatie is `~/.local/share/cinnanote/`. Als `XDG_DATA_HOME` is ingesteld, gebruikt CinnaNote `$XDG_DATA_HOME/cinnanote/`.
+### Local files
 
-| Bestand of map | Inhoud |
+Right-click a note and choose **Open notes folder**. The default location is `~/.local/share/cinnanote/`. If you have set `XDG_DATA_HOME`, CinnaNote uses `$XDG_DATA_HOME/cinnanote/`.
+
+| File or folder | Contents |
 | --- | --- |
-| `notitie-*.md` | Tekst en afvinkstatus in UTF-8 |
-| `koppelingen/` | Het gekozen bestand per briefje |
-| `backups/` | Lokale reservekopieën per update |
+| `note-*.md` | Markdown text and checkbox states in UTF-8 |
+| `bindings/` | File associations for individual desklets |
+| `backups/` | Local backups grouped by update |
 
-Bij wijzigingen vanuit een andere editor leest CinnaNote het opgeslagen bestand opnieuw. Als je tegelijk in twee editors schrijft, voorkomt een versiecontrole dat je ongemerkt een nieuwere wijziging overschrijft.
+Earlier installations may still use `notitie-*.md` and `koppelingen/`. Leave these names in place.
 
-### Verwijderen
+CinnaNote reloads files saved by an external editor. If you edit the same note in two places, the built-in editor checks for newer changes before saving.
 
-Haal de briefjes van het bureaublad en verwijder de programmamap `~/.local/share/cinnamon/desklets/cinnanote@nard/`. Bij een eigen `XDG_DATA_HOME` vind je de programmamap onder `$XDG_DATA_HOME/cinnamon/desklets/`. Je notities en back-ups staan apart en blijven bewaard.
+### Uninstall
 
-## Ontwikkeling en tests
+Remove the desklets from the desktop and delete the program folder `~/.local/share/cinnamon/desklets/cinnanote@nard/`. If you have set `XDG_DATA_HOME`, the program folder is `$XDG_DATA_HOME/cinnamon/desklets/cinnanote@nard/`. Your notes and backups remain in their separate data folder.
 
-De desklet gebruikt Cinnamon JavaScript, Pango en Cairo. De Python-onderdelen verzorgen de GTK-editor, bestandskoppelingen en herstel. Node.js is alleen nodig voor de JavaScript-tests.
+## Development and tests
 
-Voer de tests uit vanuit de hoofdmap van het project.
+The desklet uses Cinnamon JavaScript, Pango and Cairo. Python handles the GTK editor, file associations and recovery. Only the JavaScript tests require Node.js.
+
+Run the tests from the project root.
 
 ```bash
 node tests/check.js
@@ -168,6 +177,6 @@ node tests/desktop.js
 /usr/bin/python3 -B tests/storage_test.py
 ```
 
-De tests controleren onder meer Markdown, taakvakjes, hoogteberekening, bestandsopslag en herstel. De desktoptest simuleert Cinnamon. De volledige integratie met een actieve Cinnamon-sessie is nog niet geverifieerd.
+The tests cover Markdown, checkboxes, sizing, file storage and recovery. The desktop test simulates Cinnamon. Integration with a live Cinnamon session remains unverified.
 
-CinnaNote is bedoeld voor korte notities van maximaal 256 KiB, 2.500 regels en 8.192 UTF-16-code-eenheden per regel.
+CinnaNote is designed for short notes of up to 256 KiB, 2,500 lines and 8,192 UTF-16 code units per line.
